@@ -1,7 +1,5 @@
 # SeregaDeveloper
 
-[![Software developer and CTF player](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3500&pause=1600&color=7457D6&vCenter=true&repeat=false&width=460&height=44&lines=Software+developer+%26+CTF+player)](https://github.com/DenverCoder1/readme-typing-svg)
-
 I write software, play CTFs, and work with tools for threat detection, security monitoring, and incident response.
 
 ## Development
